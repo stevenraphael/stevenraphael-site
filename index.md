@@ -9,6 +9,7 @@ I am Steven Raphael, a first-year PhD student at the University of Utah. I am cu
 # Publications
 
 **Inductive Functions: Schedulable Recurrences in Halide**
+
 **Raphael, S**; Adams, A; Reinking, A; Kamil, S; Collin, T; Amarasinghe, S. Accepted to CGO 2027. (no arXiv yet).
 
 # Experience
