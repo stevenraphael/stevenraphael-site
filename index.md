@@ -2,122 +2,31 @@
 layout: default
 ---
 
-Text can be **bold**, _italic_, or ~~strikethrough~~.
+# Steven Raphael
 
-[Link to another page](./another-page.html).
+I am Steven Raphael, a first-year PhD student at the University of Utah. I am currently researching performance models for GPU kernels.
 
-There should be whitespace between paragraphs.
+# Publications
 
-There should be whitespace between paragraphs. We recommend including a README, or a file with information about your project.
+**Inductive Functions: Schedulable Recurrences in Halide**
+**Raphael, S**; Adams, A; Reinking, A; Kamil, S; Collin, T; Amarasinghe, S. Accepted to CGO 2027. (no arXiv yet).
 
-# Header 1
+# Experience
 
-This is a normal paragraph following a header. GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere.
+**Adobe Research intern**
+_Adobe, Cambridge, Massachusetts_
+* Implemented a new feature in the Halide programming language and submitted my research to the 2027 CGO conference (First-author; publication accepted).
 
-## Header 2
+**Design and Analysis of Algorithms Graduate Teaching Assistant**
+_Massachusetts Institute of Technology, Cambridge, Massachusetts_
+* Responsibilities included leading weekly recitations, holding office hours twice per week, preparing homework assignments, and grading exams.
 
-> This is a blockquote following a header.
->
-> When something is important enough, you do it even if the odds are not in your favor.
+# Education
 
-### Header 3
+**UNIVERSITY OF UTAH, Salt Lake City, Utah**
+* PhD candidate in Computer Science (current)
 
-```js
-// Javascript code with syntax highlighting.
-var fun = function lang(l) {
-  dateformat.i18n = require('./lang/' + l)
-  return true;
-}
-```
-
-```ruby
-# Ruby code with syntax highlighting
-GitHubPages::Dependencies.gems.each do |gem, version|
-  s.add_dependency(gem, "= #{version}")
-end
-```
-
-#### Header 4
-
-*   This is an unordered list following a header.
-*   This is an unordered list following a header.
-*   This is an unordered list following a header.
-
-##### Header 5
-
-1.  This is an ordered list following a header.
-2.  This is an ordered list following a header.
-3.  This is an ordered list following a header.
-
-###### Header 6
-
-| head1        | head two          | three |
-|:-------------|:------------------|:------|
-| ok           | good swedish fish | nice  |
-| out of stock | good and plenty   | nice  |
-| ok           | good `oreos`      | hmm   |
-| ok           | good `zoute` drop | yumm  |
-
-### There's a horizontal rule below this.
-
-* * *
-
-### Here is an unordered list:
-
-*   Item foo
-*   Item bar
-*   Item baz
-*   Item zip
-
-### And an ordered list:
-
-1.  Item one
-1.  Item two
-1.  Item three
-1.  Item four
-
-### And a nested list:
-
-- level 1 item
-  - level 2 item
-  - level 2 item
-    - level 3 item
-    - level 3 item
-- level 1 item
-  - level 2 item
-  - level 2 item
-  - level 2 item
-- level 1 item
-  - level 2 item
-  - level 2 item
-- level 1 item
-
-### Small image
-
-![Octocat](https://github.githubassets.com/images/icons/emoji/octocat.png)
-
-### Large image
-
-![Branching](https://guides.github.com/activities/hello-world/branching.png)
-
-
-### Definition lists can be used with HTML syntax.
-
-<dl>
-<dt>Name</dt>
-<dd>Godzilla</dd>
-<dt>Born</dt>
-<dd>1952</dd>
-<dt>Birthplace</dt>
-<dd>Japan</dd>
-<dt>Color</dt>
-<dd>Green</dd>
-</dl>
-
-```
-Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
-```
-
-```
-The final element.
-```
+**MASSACHUSETTS INSTITUTE OF TECHNOLOGY**
+* Master of Engineering in Computer Science, 2024-2026
+* Bachelor of Science in Computer Science, GPA: 5.0/5.0, 2020-2024
+* Minors in Brain & Cognitive Science and Mathematics
